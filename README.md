@@ -5,5 +5,6 @@ This directory contains the full code for the preprocessing, training, evaluatio
 ## Contents
 ---
 
-+ `./projects`: full code script except svm
++ `./project.ipynb`: code script except svm
 +  `./run_svm_loso`: svm training
++ `./project2`: feature engineering pipeline and classisal ml training
